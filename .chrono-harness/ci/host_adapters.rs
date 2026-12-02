@@ -78,9 +78,9 @@ pub fn deployed_tool_installer() -> (source: &'static str) {
 }
 
 pub fn installer_digest_matches(digest: &String) -> (accepted: bool)
-    ensures accepted == (digest@ == "a6790b6192f24cba0554029eb767568432fdbe9d925f76ef9c19ca7f3587a204"@),
+    ensures accepted == (digest@ == "c659ca8456834841d4f27d18c30c024b874bee3ea2bcf9e7de94b6f19e9fa099"@),
 {
-    *digest == "a6790b6192f24cba0554029eb767568432fdbe9d925f76ef9c19ca7f3587a204".to_string()
+    *digest == "c659ca8456834841d4f27d18c30c024b874bee3ea2bcf9e7de94b6f19e9fa099".to_string()
 }
 
 /// Both deployed files are inputs to this proof compilation and its native test.
